@@ -6,6 +6,7 @@ import "./component/fontawesome-free-5.15.1-web/css/all.min.css";
 import Inicio from "./component/Inicio";
 import Diseños1 from "./component/Diseños1";
 import Diseños2 from "./component/Diseños2";
+import Herramientas from "./component/Herramientas";
 import Contactar from "./component/Contactar";
 import Footer from "./component/Footer";
 import WhatsAppFloat from "./component/WhatsAppFloat";
@@ -143,6 +144,7 @@ function App() {
 
       <Inicio />
       <Diseños2 />
+      <Herramientas />
       <Diseños1 enlace={enlacediseños} enlaceskills={enlaceskills} />
       <Contactar enlace={enlacecontactar} />
       <Footer />
