@@ -387,8 +387,8 @@ input[id="3"]:checked~.pagination .pagination-item[for="3"] {
   bottom: 0;
   left: 0;
   width: 100%;
-  background: rgb(35, 45, 60); /* Azul espacial sólido */
-  color: rgba(255, 255, 255, 0.75); /* Blanco plata suave */
+  background: linear-gradient(135deg, #3f227d 0%, #16498a 35%, #0d3266 100%);
+  color: rgba(255, 255, 255, 0.92);
   padding: 0.8vh 0;
   text-align: center;
   border-radius: 0 0 8px 8px;
