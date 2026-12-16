@@ -278,7 +278,7 @@ function Diseños1(props) {
 
             {/* Fila compacta 2 columnas: Diseños dinámicos + Proyecto Mitiko */}
             <div className="proyectos-fila-doble">
-              {/* Proyecto 2: Diseños dinámicos */}
+              {/* Proyecto 2: Cubeshopsv */}
               <article className="proyecto-card">
                 <div className="proyecto-card-header">
                   <div className="proyecto-dots" aria-hidden="true">
@@ -286,7 +286,7 @@ function Diseños1(props) {
                     <span></span>
                     <span></span>
                   </div>
-                  <p className="proyecto-nombre">Diseños dinámicos</p>
+                  <p className="proyecto-nombre">Cubeshopsv</p>
                   <span className="proyecto-tag">En desarrollo</span>
                 </div>
 
@@ -295,7 +295,7 @@ function Diseños1(props) {
                   href="https://next-cube-one.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  title="Visitar Cubestore"
+                  title="Visitar Cubeshopsv"
                 >
                   <div className="img-5">
                     <div
