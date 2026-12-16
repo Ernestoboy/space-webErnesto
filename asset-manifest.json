@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/space-webErnesto/static/css/main.3e492d52.css",
-    "main.js": "/space-webErnesto/static/js/main.1f27a159.js",
+    "main.css": "/space-webErnesto/static/css/main.f6a1bb49.css",
+    "main.js": "/space-webErnesto/static/js/main.bdc15ff9.js",
     "static/js/453.254993ed.chunk.js": "/space-webErnesto/static/js/453.254993ed.chunk.js",
     "static/media/fa-solid-900.svg": "/space-webErnesto/static/media/fa-solid-900.371dbce0dd46bd4d2033.svg",
     "static/media/fa-brands-400.svg": "/space-webErnesto/static/media/fa-brands-400.e33e2cf6e02cac2ccb77.svg",
@@ -12,7 +12,6 @@
     "static/media/fa-brands-400.eot": "/space-webErnesto/static/media/fa-brands-400.0fea24969112a781acd2.eot",
     "static/media/fa-brands-400.ttf": "/space-webErnesto/static/media/fa-brands-400.ec82f282c7f54b637098.ttf",
     "static/media/Aprende&Emprende.png": "/space-webErnesto/static/media/Aprende&Emprende.e804c80b59fd8fcc034e.png",
-    "static/media/img-reactTesting.svg": "/space-webErnesto/static/media/img-reactTesting.8b1e8c04e7ba3bcf982a.svg",
     "static/media/seccionTalleres.png": "/space-webErnesto/static/media/seccionTalleres.0175d861ca3243543c10.png",
     "static/media/fa-solid-900.woff": "/space-webErnesto/static/media/fa-solid-900.46fdbd2d897f8824e63c.woff",
     "static/media/fa-brands-400.woff": "/space-webErnesto/static/media/fa-brands-400.dc2cbadd690e1d4b2c9c.woff",
@@ -29,24 +28,24 @@
     "static/media/tec-react.png": "/space-webErnesto/static/media/tec-react.2f009b2e65020ab52b67.png",
     "static/media/fa-regular-400.woff": "/space-webErnesto/static/media/fa-regular-400.1069ea55beaa01060302.woff",
     "static/media/fa-regular-400.woff2": "/space-webErnesto/static/media/fa-regular-400.1008b5226941c24f4468.woff2",
-    "static/media/img-reactRouter.svg": "/space-webErnesto/static/media/img-reactRouter.b508dad6c617913ec96c.svg",
-    "static/media/skill-icons--jest.svg": "/space-webErnesto/static/media/skill-icons--jest.79f70249b5221138772c99b5a89d5aaa.svg",
     "static/media/skill-icons--nodejs-dark.svg": "/space-webErnesto/static/media/skill-icons--nodejs-dark.3a38e7ab41ccb3010895e12e640af258.svg",
     "static/media/skill-icons--redux.svg": "/space-webErnesto/static/media/skill-icons--redux.9bd8c0791198515373d1e58534686ac5.svg",
     "static/media/skill-icons--react-light.svg": "/space-webErnesto/static/media/skill-icons--react-light.7f081b0f43abec6a11ee41ef91804e09.svg",
+    "static/media/openai-icon.svg": "/space-webErnesto/static/media/openai-icon.0f52cdbd9e611f36c9eb.svg",
     "static/media/devicon--firebase.svg": "/space-webErnesto/static/media/devicon--firebase.0da0d859b631131388ae4c68fce3c578.svg",
     "static/media/skill-icons--expressjs-light.svg": "/space-webErnesto/static/media/skill-icons--expressjs-light.2dfe82373011897e4ef9ef170957b71f.svg",
     "static/media/skill-icons--javascript.svg": "/space-webErnesto/static/media/skill-icons--javascript.a1de6585b2de0f3e57160c7e9e402451.svg",
     "static/media/skill-icons--mongodb.svg": "/space-webErnesto/static/media/skill-icons--mongodb.3c06557a4fdbfe9524798afe9fd70857.svg",
     "index.html": "/space-webErnesto/index.html",
-    "static/media/skill-icons--tailwindcss-light.svg": "/space-webErnesto/static/media/skill-icons--tailwindcss-light.36077f1c05f5e2510b49d309e5e03429.svg",
+    "static/media/supabase-icon.svg": "/space-webErnesto/static/media/supabase-icon.b38660ae11a835421d41.svg",
     "static/media/skill-icons--css.svg": "/space-webErnesto/static/media/skill-icons--css.8589ca03e89917ca472a7709fc751fd2.svg",
-    "main.3e492d52.css.map": "/space-webErnesto/static/css/main.3e492d52.css.map",
-    "main.1f27a159.js.map": "/space-webErnesto/static/js/main.1f27a159.js.map",
+    "static/media/nextjs-icon.svg": "/space-webErnesto/static/media/nextjs-icon.1d91eb743c3e575cdae4.svg",
+    "main.f6a1bb49.css.map": "/space-webErnesto/static/css/main.f6a1bb49.css.map",
+    "main.bdc15ff9.js.map": "/space-webErnesto/static/js/main.bdc15ff9.js.map",
     "453.254993ed.chunk.js.map": "/space-webErnesto/static/js/453.254993ed.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.3e492d52.css",
-    "static/js/main.1f27a159.js"
+    "static/css/main.f6a1bb49.css",
+    "static/js/main.bdc15ff9.js"
   ]
 }
