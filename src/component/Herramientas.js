@@ -36,7 +36,7 @@ const slidesContenedor2 = [
   },
 ];
 
-function Herramientas() {
+function Herramientas(props) {
   const [indice1, setIndice1] = useState(0);
   const [indice2, setIndice2] = useState(0);
   const [pausado1, setPausado1] = useState(false);
@@ -104,7 +104,7 @@ function Herramientas() {
   const slideActual1 = slidesContenedor1[indice1];
 
   return (
-    <section className="seccion-herramientas">
+    <section className="seccion-herramientas" ref={props.enlace}>
       <div className="contenedor-herramientas">
         <div className="herramientas-encabezado">
           <h2 className="herramientas-titulo">

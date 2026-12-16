@@ -12,6 +12,8 @@ import Footer from "./component/Footer";
 import WhatsAppFloat from "./component/WhatsAppFloat";
 
 function App() {
+  const enlacesoluciones = useRef(null);
+  const enlaceherramientas = useRef(null);
   const enlacediseños = useRef(null);
   const enlacecontactar = useRef(null);
   const enlaceskills = useRef(null);
@@ -20,6 +22,8 @@ function App() {
 
   useEffect(() => {
     const secciones = [
+      { nombre: "soluciones", ref: enlacesoluciones },
+      { nombre: "herramientas", ref: enlaceherramientas },
       { nombre: "diseños", ref: enlacediseños },
       { nombre: "skills", ref: enlaceskills },
       { nombre: "contactar", ref: enlacecontactar },
@@ -86,14 +90,20 @@ function App() {
           <p className={`tab1${seccionActiva === "inicio" ? " active" : ""}`} onClick={onScroll()}>
             Inicio
           </p>
-          <p className={`tab2${seccionActiva === "diseños" ? " active" : ""}`} onClick={onScroll(enlacediseños)}>
+          <p className={`tab2${seccionActiva === "soluciones" ? " active" : ""}`} onClick={onScroll(enlacesoluciones)}>
+            Soluciones
+          </p>
+          <p className={`tab3${seccionActiva === "herramientas" ? " active" : ""}`} onClick={onScroll(enlaceherramientas)}>
+            Herramientas
+          </p>
+          <p className={`tab4${seccionActiva === "diseños" ? " active" : ""}`} onClick={onScroll(enlacediseños)}>
             Diseños
           </p>
-          <p className={`tab3${seccionActiva === "skills" ? " active" : ""}`} onClick={onScroll(enlaceskills)}>
-            skills
+          <p className={`tab5${seccionActiva === "skills" ? " active" : ""}`} onClick={onScroll(enlaceskills)}>
+            Skills
           </p>
-          <p className={`tab4${seccionActiva === "contactar" ? " active" : ""}`} onClick={onScroll(enlacecontactar)}>
-            contactar...
+          <p className={`tab6${seccionActiva === "contactar" ? " active" : ""}`} onClick={onScroll(enlacecontactar)}>
+            Contacto
           </p>
         </nav>
       </div>
@@ -104,14 +114,20 @@ function App() {
           <p className={`tab1-movil${seccionActiva === "inicio" ? " active" : ""}`} onClick={onScroll()}>
             <i className="fa fa-user"></i>Inicio
           </p>
-          <p className={`tab2-movil${seccionActiva === "diseños" ? " active" : ""}`} onClick={onScroll(enlacediseños)}>
+          <p className={`tab2-movil${seccionActiva === "soluciones" ? " active" : ""}`} onClick={onScroll(enlacesoluciones)}>
+            <i className="fa fa-th-large"></i>Soluciones
+          </p>
+          <p className={`tab3-movil${seccionActiva === "herramientas" ? " active" : ""}`} onClick={onScroll(enlaceherramientas)}>
+            <i className="fa fa-tools"></i>Herramientas
+          </p>
+          <p className={`tab4-movil${seccionActiva === "diseños" ? " active" : ""}`} onClick={onScroll(enlacediseños)}>
             <i className="fa fa-object-group"></i>Diseños
           </p>
-          <p className={`tab3-movil${seccionActiva === "skills" ? " active" : ""}`} onClick={onScroll(enlaceskills)}>
+          <p className={`tab5-movil${seccionActiva === "skills" ? " active" : ""}`} onClick={onScroll(enlaceskills)}>
             <i className="fa fa-brain"></i>Skills
           </p>
-          <p className={`tab4-movil${seccionActiva === "contactar" ? " active" : ""}`} onClick={onScroll(enlacecontactar)}>
-            <i className="fa fa-satellite"></i>Contactar
+          <p className={`tab6-movil${seccionActiva === "contactar" ? " active" : ""}`} onClick={onScroll(enlacecontactar)}>
+            <i className="fa fa-satellite"></i>Contacto
           </p>
         </nav>
       </div>
@@ -143,8 +159,8 @@ function App() {
       <div class="fondo-circular"></div>
 
       <Inicio />
-      <Diseños2 />
-      <Herramientas />
+      <Diseños2 enlace={enlacesoluciones} />
+      <Herramientas enlace={enlaceherramientas} />
       <Diseños1 enlace={enlacediseños} enlaceskills={enlaceskills} />
       <Contactar enlace={enlacecontactar} />
       <Footer />

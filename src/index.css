@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Dancing+Script:wght@500;700&display=swap');
 
 *,
 *::before,
@@ -10,21 +10,24 @@
 
 :root {
   /* Space palette */
-  --space-dark: #050520;
-  --space-deep: #0a0a3e;
-  --space-mid: #0f0f5c;
+  --space-dark: #04051a;
+  --space-deep: #090b2e;
+  --space-mid: #10144a;
   --space-accent: #1d92e2;
   --space-cyan: #00e5ff;
   --space-purple: #7c4dff;
   --space-orange: #f77119;
   --space-gold: #ffc107;
-  --space-white: #e8eaf6;
-  --glass-bg: rgba(255, 255, 255, 0.06);
+  --space-white: #eef2ff;
+  --glass-bg: rgba(255, 255, 255, 0.045);
+  --glass-bg-strong: rgba(11, 14, 48, 0.72);
   --glass-border: rgba(255, 255, 255, 0.12);
-  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --glass-border-hover: rgba(0, 229, 255, 0.35);
+  --glass-shadow: 0 14px 44px rgba(0, 0, 0, 0.4);
   --text-primary: #ffffff;
-  --text-secondary: rgba(255, 255, 255, 0.7);
-  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --text-secondary: rgba(226, 232, 255, 0.74);
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-accent: 'Dancing Script', cursive;
 }
 
@@ -39,6 +42,28 @@ body {
   background: var(--space-dark);
   color: var(--text-primary);
   overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(0, 229, 255, 0.25);
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #04051a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--space-accent), var(--space-purple));
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--space-cyan), var(--space-orange));
 }
 
 code {

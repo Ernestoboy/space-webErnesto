@@ -5,134 +5,132 @@ import Swal from "sweetalert2";
 import { db } from "../firebase";
 
 const Contactar = (props) => {
-  
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
-  const [fondo, setFondo] = useState();
-  
-
-
 
   const handleSubmit = (e) => {
     e.preventDefault();
-   
-    
-    
+
     db.collection("contacts")
       .add({
-      
         email: email,
         message: message,
       })
       .then(() => {
-         
-Swal.fire({
-  title:"Formulario enviado", 
-  text:"Pronto me pondre en contacto contigo",
-  icon:"success",
-  showConfirmButton: false ,
-  timer:"4000",
-  })        
- 
+        Swal.fire({
+          title: "Formulario enviado",
+          text: "Pronto me pondré en contacto contigo",
+          icon: "success",
+          showConfirmButton: false,
+          timer: "4000",
+        });
       })
       .catch((error) => {
         alert(error.message);
-        
-        
       });
 
-  
     setEmail("");
     setMessage("");
   };
 
- 
-
-  const ColorBackground = {
-    position:"absolute",
-  width:"100%",
-  height:"100%",
-  background: fondo === "oscuro" ? "rgba(0,0,0,0.15)" : "transparent" ,
- 
-  }
-  const FondoColor = (e) => {
-    const { name } = e.target;
-
-    setFondo(name);
-  };
   return (
-    <div class="seccion-contactar" >
-      <div style={ColorBackground} ></div>
-      <div class="contenedor-contactar">
-      <div className="contenedor-botones">
-<div className="botones">
-      <button onClick={FondoColor} name="claro"><i class="fas fa-sun"></i></button>
-      <button onClick={FondoColor} name="oscuro"><i class="fas fa-moon"></i></button>
-</div>     
-</div>  
-        <div class="contenedor-1">
+    <section className="seccion-contactar" ref={props.enlace}>
+      <div className="contenedor-contactar">
+        {/* Columna 1: Método de trabajo */}
+        <div className="contenedor-1">
           <div className="contenido-1-izquierdo">
-            <p className="titulo-metodous">Metodo de trabajo</p>
+            <span className="contactar-kicker">Paso a paso</span>
+            <h2 className="titulo-metodous">Método de trabajo</h2>
             <p className="comentario">
-              Para la realizacion de tu pagina web tanto al inicio como en el
-              proceso trataremos ciertos parametros para que tanto la entrega de
-              tu pagina web como la paga puedan ser confiables y efectivas{" "}
-              <br />
-              <br />
-              para comenzar :
+              Para la realización de tu página web definimos parámetros claros
+              desde el inicio para que tanto la entrega como tu inversión sean
+              confiables y efectivas. Para comenzar:
             </p>
-            <p className="ListaMetodoDeTrabajo">
-              1- El nombre de las secciones que quieres que contenga tu web (
-              Incio , productos , eventos , etc . )
-            </p>
-            <p className="ListaMetodoDeTrabajo">
-              2- De mi parte un informe en pdf de las caracteristicas y
-              funciones de tu pagina web de tu negocio como la web que
-              administrara la web de tu negocio .
-            </p>
-            <p className="ListaMetodoDeTrabajo">
-              3- Monto de tu inversion y fecha de entrega .
-            </p>
+
+            <div className="metodo-pasos">
+              <div className="ListaMetodoDeTrabajo">
+                <span className="paso-num">01</span>
+                <p>
+                  El nombre de las secciones que quieres que contenga tu web
+                  (Inicio, productos, eventos, etc.).
+                </p>
+              </div>
+              <div className="ListaMetodoDeTrabajo">
+                <span className="paso-num">02</span>
+                <p>
+                  Te entrego un informe en PDF con las características y
+                  funciones tanto de tu sitio web como de su panel
+                  administrador.
+                </p>
+              </div>
+              <div className="ListaMetodoDeTrabajo">
+                <span className="paso-num">03</span>
+                <p>Definimos el monto de tu inversión y la fecha de entrega.</p>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="contenedor-2" ref={props.enlace}>
-          <div class="contenedor-form">
+
+        {/* Columna 2: Formulario */}
+        <div className="contenedor-2">
+          <div className="contenedor-form">
             <form onSubmit={handleSubmit}>
-              <p class="titulo-contactarme">Contactarme</p>
+              <h3 className="titulo-contactarme">Contactarme</h3>
+              <p className="form-subtitulo">
+                Cuéntame tu idea y empecemos a darle forma.
+              </p>
 
-              <label class="correo">Correo</label>
-              <input placeholder="Email" 
-               value={email}
-               onChange={(e) => setEmail(e.target.value)}/>
+              <div className="form-campo">
+                <label className="correo" htmlFor="contacto-email">
+                  Correo electrónico
+                </label>
+                <input
+                  id="contacto-email"
+                  type="email"
+                  placeholder="tucorreo@ejemplo.com"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  required
+                />
+              </div>
 
-              <textarea placeholder="Cuentame un poco de tu negocio"  value={message}
-          onChange={(e) => setMessage(e.target.value)}></textarea>
+              <div className="form-campo">
+                <label className="correo" htmlFor="contacto-mensaje">
+                  Mensaje
+                </label>
+                <textarea
+                  id="contacto-mensaje"
+                  placeholder="Cuéntame un poco de tu negocio o proyecto..."
+                  value={message}
+                  onChange={(e) => setMessage(e.target.value)}
+                  required
+                ></textarea>
+              </div>
 
-              <button type="submit">
-                Enviar
-             
+              <button type="submit" className="btn-enviar-contacto">
+                Enviar mensaje <i className="fas fa-paper-plane"></i>
               </button>
             </form>
           </div>
         </div>
 
-        <div class="espacial">
-          <p>
-            <i>1</i>Diversifica tu estrategia de marketing.
-          </p>
-          <p>
-            <i>2</i>Apuesta por la retención del cliente.
-          </p>
-          <p>
-            <i>3</i>Manténte actualizado.
-          </p>
+        {/* Columna 3: Nave espacial (diseño original) */}
+        <div className="contenedor-espacial">
+          <div className="espacial">
+            <p>
+              <i>1</i>Diversifica tu estrategia de marketing.
+            </p>
+            <p>
+              <i>2</i>Apuesta por la retención del cliente.
+            </p>
+            <p>
+              <i>3</i>Manténte actualizado.
+            </p>
           </div>
-         
-
         </div>
-   
       </div>
+    </section>
   );
-}
+};
 
 export default Contactar;
