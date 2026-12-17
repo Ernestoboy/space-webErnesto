@@ -1,0 +1,360 @@
+/* ===== SECCIÓN CONTACTAR ===== */
+.seccion-contactar {
+  position: relative;
+  width: 100%;
+  min-height: 92vh;
+  padding: 8vh 9.5vw 8vh 5vw;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.contenedor-contactar {
+  position: relative;
+  width: 100%;
+  max-width: 1400px;
+  display: grid;
+  grid-template-columns: 1.05fr 1.15fr 0.8fr;
+  overflow: hidden;
+  border-radius: 26px;
+  background: rgba(10, 13, 46, 0.62);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-top: 3px solid var(--space-orange);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.48);
+}
+
+/* ===== COLUMNA IZQUIERDA (MÉTODO DE TRABAJO) ===== */
+.contenedor-1 {
+  padding: 2.5rem 2.2rem;
+  background: linear-gradient(160deg, rgba(29, 146, 226, 0.12), rgba(124, 77, 255, 0.08));
+  border-right: 1px solid rgba(255, 255, 255, 0.09);
+  display: flex;
+  align-items: center;
+}
+
+.contenido-1-izquierdo {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contactar-kicker {
+  width: max-content;
+  padding: 0.26rem 0.8rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: var(--space-cyan);
+  background: rgba(0, 229, 255, 0.08);
+  border: 1px solid rgba(0, 229, 255, 0.25);
+}
+
+.titulo-metodous {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2vw, 2.05rem);
+  font-weight: 700;
+  margin: 0;
+  background: linear-gradient(135deg, #ffffff 0%, var(--space-cyan) 70%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.comentario {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0 0 0.4rem 0;
+}
+
+.metodo-pasos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.ListaMetodoDeTrabajo {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-left: 3px solid var(--space-cyan);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.ListaMetodoDeTrabajo:hover {
+  transform: translateX(4px);
+  border-left-color: var(--space-orange);
+}
+
+.paso-num {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--space-cyan);
+  background: rgba(0, 229, 255, 0.1);
+  border: 1px solid rgba(0, 229, 255, 0.24);
+  padding: 0.25rem 0.5rem;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.ListaMetodoDeTrabajo p {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--space-white);
+  margin: 0;
+}
+
+/* ===== COLUMNA CENTRAL (FORMULARIO) ===== */
+.contenedor-2 {
+  padding: 2.5rem 2.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(4, 6, 26, 0.35);
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.contenedor-form {
+  width: 100%;
+  padding: 1.9rem;
+  border-radius: 20px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.055), rgba(29, 146, 226, 0.06));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.32);
+}
+
+.seccion-contactar form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.titulo-contactarme {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.95vw, 2rem);
+  font-weight: 700;
+  color: #ffffff;
+  text-align: center;
+  margin: 0;
+}
+
+.form-subtitulo {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  text-align: center;
+  margin: -0.5rem 0 0.4rem 0;
+}
+
+.form-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.seccion-contactar label {
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--space-white);
+}
+
+.seccion-contactar input,
+.seccion-contactar textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 0.95rem;
+  font-family: var(--font-body);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  outline: none;
+  padding: 0.82rem 1rem;
+  transition: border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.seccion-contactar textarea {
+  min-height: 150px;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.seccion-contactar input:focus,
+.seccion-contactar textarea:focus {
+  border-color: var(--space-cyan);
+  background: rgba(255, 255, 255, 0.09);
+  box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.14);
+}
+
+.seccion-contactar input::placeholder,
+.seccion-contactar textarea::placeholder {
+  color: rgba(255, 255, 255, 0.36);
+}
+
+.seccion-contactar .btn-enviar-contacto {
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.92rem 1.4rem;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--space-orange) 0%, #ff5722 100%);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 26px rgba(247, 113, 25, 0.36);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.seccion-contactar .btn-enviar-contacto:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 34px rgba(247, 113, 25, 0.5);
+  filter: brightness(1.06);
+}
+
+.seccion-contactar .btn-enviar-contacto:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ===== COLUMNA DERECHA (NAVE ESPACIAL — DISEÑO ORIGINAL) ===== */
+.contenedor-espacial {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1.2rem;
+}
+
+.espacial {
+  position: relative;
+  width: 72%;
+  min-width: 190px;
+  height: 78%;
+  min-height: 410px;
+  background: url("../gallery/nave2.png") center / cover no-repeat;
+}
+
+.espacial p {
+  position: relative;
+  right: 22%;
+  top: 44%;
+  background: rgba(4, 6, 24, 0.74);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #eef2ff;
+  padding: 1vh;
+  margin-bottom: 1.2vh;
+  border-radius: 10px;
+  font-size: 0.9vw;
+  font-weight: 400;
+  font-family: var(--font-body);
+  line-height: 1.4;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+.espacial p i {
+  position: absolute;
+  padding: 0.3vh 0.8vh;
+  left: -2vh;
+  top: -1.2vh;
+  color: var(--space-gold);
+  background: linear-gradient(135deg, var(--space-accent), var(--space-purple));
+  border-radius: 50%;
+  border-bottom: 2px solid var(--space-gold);
+  font-size: 1vw;
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* ===== RESPONSIVE ===== */
+@media only screen and (max-width: 1120px) {
+  .contenedor-contactar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contenedor-espacial {
+    grid-column: 1 / -1;
+    padding: 2rem;
+  }
+
+  .espacial {
+    width: 260px;
+    min-height: 360px;
+  }
+
+  .espacial p {
+    right: 0;
+    font-size: 0.9rem;
+  }
+
+  .espacial p i {
+    font-size: 0.95rem;
+  }
+}
+
+@media only screen and (max-width: 840px) {
+  .seccion-contactar {
+    padding: 6vh 5vw;
+    min-height: auto;
+  }
+
+  .contenedor-contactar {
+    grid-template-columns: 1fr;
+    border-radius: 20px;
+  }
+
+  .contenedor-1,
+  .contenedor-2 {
+    padding: 1.6rem 1.3rem;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .contenedor-form {
+    padding: 1.35rem;
+  }
+
+  .espacial {
+    width: 72%;
+    max-width: 280px;
+    min-height: 340px;
+  }
+
+  .espacial p {
+    right: 6%;
+    top: 42%;
+    font-size: 0.95rem;
+    padding: 0.8rem;
+  }
+
+  .espacial p i {
+    font-size: 0.95rem;
+  }
+}
