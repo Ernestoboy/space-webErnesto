@@ -59,12 +59,7 @@ function App() {
     } else {
       ref.current?.scrollIntoView({ behavior: "smooth" });
     }
-  };
-
-  const navPanelStyle = {
-    transform: navmovil ? "translateX(0)" : "translateX(110%)",
-    opacity: navmovil ? 1 : 0,
-    pointerEvents: navmovil ? "auto" : "none",
+    setNavmovil(false);
   };
 
   const toggleNavMovil = () => {
@@ -124,45 +119,72 @@ function App() {
         </nav>
       </div>
 
-      <div className="Contenedor-navegacion-movil" onClick={toggleNavMovil}>
-        <i className="fa fa-bars"></i>
-        <nav style={navPanelStyle}>
-          <p
-            className={`tab1-movil${seccionActiva === "inicio" ? " active" : ""}`}
+      <div className="Contenedor-navegacion-movil">
+        <div
+          className={`nav-movil-backdrop${navmovil ? " open" : ""}`}
+          onClick={() => setNavmovil(false)}
+          aria-hidden="true"
+        />
+
+        <button
+          type="button"
+          className={`nav-movil-fab${navmovil ? " open" : ""}`}
+          onClick={toggleNavMovil}
+          aria-label={navmovil ? "Cerrar menú" : "Abrir menú"}
+          aria-expanded={navmovil}
+        >
+          <i className={navmovil ? "fas fa-times" : "fas fa-compass"}></i>
+        </button>
+
+        <nav className={`nav-movil-lista${navmovil ? " open" : ""}`}>
+          <button
+            type="button"
+            className={`nav-movil-item${seccionActiva === "inicio" ? " active" : ""}`}
             onClick={onScroll()}
           >
-            <i className="fa fa-user"></i>Inicio
-          </p>
-          <p
-            className={`tab2-movil${seccionActiva === "soluciones" ? " active" : ""}`}
+            <span>Inicio</span>
+            <i className="fas fa-user"></i>
+          </button>
+          <button
+            type="button"
+            className={`nav-movil-item${seccionActiva === "soluciones" ? " active" : ""}`}
             onClick={onScroll(enlacesoluciones)}
           >
-            <i className="fa fa-th-large"></i>Soluciones
-          </p>
-          <p
-            className={`tab3-movil${seccionActiva === "herramientas" ? " active" : ""}`}
+            <span>Soluciones</span>
+            <i className="fas fa-th-large"></i>
+          </button>
+          <button
+            type="button"
+            className={`nav-movil-item${seccionActiva === "herramientas" ? " active" : ""}`}
             onClick={onScroll(enlaceherramientas)}
           >
-            <i className="fa fa-tools"></i>Herramientas
-          </p>
-          <p
-            className={`tab4-movil${seccionActiva === "diseños" ? " active" : ""}`}
+            <span>Herramientas</span>
+            <i className="fas fa-tools"></i>
+          </button>
+          <button
+            type="button"
+            className={`nav-movil-item${seccionActiva === "diseños" ? " active" : ""}`}
             onClick={onScroll(enlacediseños)}
           >
-            <i className="fa fa-object-group"></i>Diseños
-          </p>
-          <p
-            className={`tab5-movil${seccionActiva === "skills" ? " active" : ""}`}
+            <span>Diseños</span>
+            <i className="fas fa-object-group"></i>
+          </button>
+          <button
+            type="button"
+            className={`nav-movil-item${seccionActiva === "skills" ? " active" : ""}`}
             onClick={onScroll(enlaceskills)}
           >
-            <i className="fa fa-brain"></i>Skills
-          </p>
-          <p
-            className={`tab6-movil${seccionActiva === "contactar" ? " active" : ""}`}
+            <span>Skills</span>
+            <i className="fas fa-brain"></i>
+          </button>
+          <button
+            type="button"
+            className={`nav-movil-item${seccionActiva === "contactar" ? " active" : ""}`}
             onClick={onScroll(enlacecontactar)}
           >
-            <i className="fa fa-satellite"></i>Contacto
-          </p>
+            <span>Contacto</span>
+            <i className="fas fa-satellite"></i>
+          </button>
         </nav>
       </div>
 
