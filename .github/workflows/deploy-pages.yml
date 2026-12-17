@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - master
+      - v2
   workflow_dispatch:
 
 permissions:
@@ -21,4 +22,19 @@ jobs:
       - run: npm ci
       - run: git config --global user.name "github-actions[bot]"
       - run: git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-      - run: npm run deploy -- -r "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+
+      - name: Build master (raíz)
+        if: github.ref_name == 'master'
+        run: npm run build
+
+      - name: Deploy master (raíz conservando /v2)
+        if: github.ref_name == 'master'
+        run: npx gh-pages -d dist --add -r "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+
+      - name: Build v2 (/v2/)
+        if: github.ref_name == 'v2'
+        run: npx vite build --base=/space-webErnesto/v2/
+
+      - name: Deploy v2 (/v2/)
+        if: github.ref_name == 'v2'
+        run: npx gh-pages -d dist --dest v2 -r "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
