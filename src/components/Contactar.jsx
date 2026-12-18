@@ -25,6 +25,9 @@ const Contactar = (props) => {
 
     setEnviando(true);
     try {
+      if (!db) {
+        throw new Error("Faltan variables de entorno de Firebase");
+      }
       await addDoc(collection(db, "contacts"), {
         email: email.trim(),
         message: message.trim(),
