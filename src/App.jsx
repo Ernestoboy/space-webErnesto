@@ -5,6 +5,7 @@ import Inicio from "./components/Inicio";
 import Soluciones from "./components/Soluciones";
 import Herramientas from "./components/Herramientas";
 import Proyectos from "./components/Proyectos";
+import Planes from "./components/Planes";
 import Contactar from "./components/Contactar";
 import Footer from "./components/Footer";
 import WhatsAppFloat from "./components/WhatsAppFloat";
@@ -14,7 +15,7 @@ function App() {
   const enlaceherramientas = useRef(null);
   const enlacediseños = useRef(null);
   const enlacecontactar = useRef(null);
-  const enlaceskills = useRef(null);
+  const enlaceplanes = useRef(null);
   const [navmovil, setNavmovil] = useState(false);
   const [seccionActiva, setSeccionActiva] = useState("inicio");
 
@@ -23,7 +24,7 @@ function App() {
       { nombre: "soluciones", ref: enlacesoluciones },
       { nombre: "herramientas", ref: enlaceherramientas },
       { nombre: "diseños", ref: enlacediseños },
-      { nombre: "skills", ref: enlaceskills },
+      { nombre: "planes", ref: enlaceplanes },
       { nombre: "contactar", ref: enlacecontactar },
     ];
 
@@ -105,10 +106,10 @@ function App() {
             Diseños
           </p>
           <p
-            className={`tab5${seccionActiva === "skills" ? " active" : ""}`}
-            onClick={onScroll(enlaceskills)}
+            className={`tab5${seccionActiva === "planes" ? " active" : ""}`}
+            onClick={onScroll(enlaceplanes)}
           >
-            Skills
+            Planes
           </p>
           <p
             className={`tab6${seccionActiva === "contactar" ? " active" : ""}`}
@@ -171,11 +172,11 @@ function App() {
           </button>
           <button
             type="button"
-            className={`nav-movil-item${seccionActiva === "skills" ? " active" : ""}`}
-            onClick={onScroll(enlaceskills)}
+            className={`nav-movil-item${seccionActiva === "planes" ? " active" : ""}`}
+            onClick={onScroll(enlaceplanes)}
           >
-            <span>Skills</span>
-            <i className="fas fa-brain"></i>
+            <span>Planes</span>
+            <i className="fas fa-layer-group"></i>
           </button>
           <button
             type="button"
@@ -189,30 +190,40 @@ function App() {
       </div>
 
       <div className="contenedor-redes">
-        <div className="nombre">Ernesto Ulloa</div>
+        <div className="nombre">Espacio para Emprender</div>
         <div className="redes">
-          <a
+          <button
+            type="button"
             className="descargar-cv"
-            href="./Web_Developer_EdgarGutierrez.pdf"
-            download
+            onClick={onScroll(enlaceplanes)}
           >
-            Descargar CV
+            Planes
+          </button>
+          <a
+            href="mailto:edgarulloa487@gmail.com"
+            className="btn-gmail-top"
+            aria-label="Enviar correo a Espacio para Emprender"
+          >
+            <svg
+              className="gmail-svg-icon"
+              viewBox="0 0 48 48"
+              aria-hidden="true"
+            >
+              <path fill="#4caf50" d="M45,16.2l-5,2.75l-5,4.75L35,40h7c1.657,0,3-1.343,3-3V16.2z" />
+              <path fill="#1e88e5" d="M3,16.2l3.614,1.71L13,23.7V40H6c-1.657,0-3-1.343-3-3V16.2z" />
+              <polygon fill="#e53935" points="35,11.2 24,19.45 13,11.2 12,17 13,23.7 24,31.95 35,23.7 36,17" />
+              <path fill="#c62828" d="M3,12.298V16.2l10,7.5V11.2L9.876,8.859C9.132,8.301,8.228,8,7.298,8h0C4.924,8,3,9.924,3,12.298z" />
+              <path fill="#fbc02d" d="M45,12.298V16.2l-10,7.5V11.2l3.124-2.341C38.868,8.301,39.772,8,40.702,8h0 C43.076,8,45,9.924,45,12.298z" />
+            </svg>
+            <span>Gmail</span>
           </a>
           <a
-            href="https://github.com/Ernestoboy"
+            href="https://www.instagram.com/"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="Instagram de Espacio para Emprender"
           >
-            <i className="fab fa-github">
-              <p>github</p>
-            </i>
-          </a>
-          <a
-            href="https://www.linkedin.com/in/ernesto-ulloa-0b61631ba/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i className="fab fa-linkedin"></i>
+            <i className="fab fa-instagram"></i>
           </a>
         </div>
       </div>
@@ -222,7 +233,8 @@ function App() {
       <Inicio />
       <Soluciones enlace={enlacesoluciones} />
       <Herramientas enlace={enlaceherramientas} />
-      <Proyectos enlace={enlacediseños} enlaceskills={enlaceskills} />
+      <Proyectos enlace={enlacediseños} />
+      <Planes enlace={enlaceplanes} />
       <Contactar enlace={enlacecontactar} />
       <Footer />
 

@@ -111,7 +111,7 @@ function Footer(props) {
       </div>
 
       <div className="footer-bottom">
-        <p>Ernesto Ulloa · Desarrollo Web Moderno</p>
+        <p>Espacio para Emprender · Soluciones Digitales para Negocios</p>
       </div>
     </footer>
   );

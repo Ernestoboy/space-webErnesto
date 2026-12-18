@@ -110,7 +110,7 @@ function Herramientas(props) {
       <div className="contenedor-herramientas">
         <div className="herramientas-encabezado">
           <h2 className="herramientas-titulo">
-            Herramientas que utilizo en mis proyectos
+            Herramientas que utilizamos en los proyectos
           </h2>
           <div className="herramientas-linea"></div>
         </div>

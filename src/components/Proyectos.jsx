@@ -1,14 +1,6 @@
 import React, { useEffect, useState } from "react";
 import "./Proyectos.css";
 
-import css from "../gallery/skill-icons--css.svg";
-import javascript from "../gallery/skill-icons--javascript.svg";
-import react from "../gallery/skill-icons--react-light.svg";
-import redux from "../gallery/skill-icons--redux.svg";
-import firebase from "../gallery/devicon--firebase.svg";
-import node from "../gallery/skill-icons--nodejs-dark.svg";
-import express from "../gallery/skill-icons--expressjs-light.svg";
-import mongodb from "../gallery/skill-icons--mongodb.svg";
 import seccionTalleres from "../gallery/seccionTalleres.png";
 
 const imagenesDiseñosDinamicos = [
@@ -86,19 +78,6 @@ const espaciosExtra = [
     imagen:
       "https://res.cloudinary.com/dlvfscbsr/image/upload/f_auto,q_auto/v1797379094/banner-5_lpodaa.jpg",
   },
-];
-
-const iconosTecnologias = [
-  { src: css, nombre: "CSS3" },
-  { src: javascript, nombre: "JavaScript" },
-  { src: react, nombre: "React" },
-  { tipo: "nextjs", nombre: "Next.js" },
-  { src: redux, nombre: "Redux" },
-  { src: node, nombre: "Node.js" },
-  { src: express, nombre: "Express" },
-  { src: mongodb, nombre: "MongoDB" },
-  { src: firebase, nombre: "Firebase" },
-  { tipo: "supabase", nombre: "Supabase" },
 ];
 
 function Proyectos(props) {
@@ -520,84 +499,6 @@ function Proyectos(props) {
               </div>
             </div>
           </aside>
-        </div>
-
-        {/* ===== SECCIÓN SKILLS ===== */}
-        <div className="skills" ref={props.enlaceskills}>
-          <div className="conocimientos">
-            <div className="conocimientos-header">
-              <span className="diseño-kicker">Stack técnico</span>
-              <h3>Skills & Tecnologías</h3>
-            </div>
-
-            <div className="skills-lista">
-              <div className="skill-pill">
-                <span className="skill-dot"></span>
-                <p>HTML, CSS, JavaScript, ECMAScript 6+</p>
-              </div>
-              <div className="skill-pill">
-                <span className="skill-dot"></span>
-                <p>React · Next.js · Redux · Router · React Testing Library</p>
-              </div>
-              <div className="skill-pill">
-                <span className="skill-dot"></span>
-                <p>Styled Components · SASS · Supabase</p>
-              </div>
-              <div className="skill-pill resaltado">
-                <span className="skill-dot"></span>
-                <p>Control de versiones: Git · GitHub</p>
-              </div>
-            </div>
-
-            <div className="logo-tecnologias">
-              {iconosTecnologias.map((tec) => (
-                <div className="icon-container" key={tec.nombre} title={tec.nombre}>
-                  {tec.tipo === "nextjs" ? (
-                    <svg
-                      className="icon"
-                      viewBox="0 0 128 128"
-                      role="img"
-                      aria-label="Next.js"
-                    >
-                      <circle
-                        cx="64"
-                        cy="64"
-                        r="60"
-                        fill="#000000"
-                        stroke="rgba(255,255,255,0.22)"
-                        strokeWidth="4"
-                      />
-                      <path
-                        d="M95.5 101.2L49.2 41H41v46h7.2V51.4l41.5 53.7a60 60 0 0 0 5.8-3.9z"
-                        fill="#ffffff"
-                      />
-                      <rect x="80" y="41" width="7.2" height="36" fill="#ffffff" />
-                    </svg>
-                  ) : tec.tipo === "supabase" ? (
-                    <svg
-                      className="icon"
-                      viewBox="0 0 109 113"
-                      fill="none"
-                      role="img"
-                      aria-label="Supabase"
-                    >
-                      <path
-                        d="M63.708 110.284C60.848 113.885 55.051 111.912 54.981 107.314L53.974 40.063H99.194C107.385 40.063 111.952 49.523 106.859 55.937L63.708 110.284Z"
-                        fill="#3ECF8E"
-                      />
-                      <path
-                        d="M45.317 2.071C48.177 -1.53 53.974 0.443 54.043 5.041L54.485 72.292H9.831C1.64 72.292 -2.928 62.832 2.166 56.418L45.317 2.071Z"
-                        fill="#3ECF8E"
-                      />
-                    </svg>
-                  ) : (
-                    <img src={tec.src} alt={tec.nombre} className="icon" />
-                  )}
-                  <span className="icon-label">{tec.nombre}</span>
-                </div>
-              ))}
-            </div>
-          </div>
         </div>
       </div>
     </section>

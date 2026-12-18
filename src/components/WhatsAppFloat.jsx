@@ -3,7 +3,7 @@ import "./WhatsAppFloat.css";
 
 const PHONE = "50360880222";
 const MESSAGE = encodeURIComponent(
-  "¡Hola! Estoy interesado/a en desarrollar un proyecto web para mi negocio y me gustaría conocer más sobre tus servicios. ¿Podríamos hablar?"
+  "¡Hola! Estoy interesado/a en desarrollar un proyecto web para mi negocio y me gustaría conocer más sobre sus servicios. ¿Podríamos hablar?"
 );
 const WA_URL = `https://wa.me/${PHONE}?text=${MESSAGE}`;
 

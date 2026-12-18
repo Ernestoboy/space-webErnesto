@@ -70,7 +70,7 @@ function Soluciones(props) {
         <div className="categorias-encabezado">
           <span className="categorias-kicker">Soluciones digitales</span>
           <h2 className="categorias-titulo-seccion">
-            Tipos de sitios que puedo construir para ti
+            Tipos de sitios que podemos construir para ti
           </h2>
           <div className="categorias-linea"></div>
         </div>

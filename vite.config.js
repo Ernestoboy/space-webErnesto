@@ -3,7 +3,10 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/space-webErnesto/",
+  base:
+    process.env.WORKERS_CI || process.env.CF_PAGES
+      ? "/"
+      : "/space-webErnesto/",
   build: {
     rollupOptions: {
       output: {

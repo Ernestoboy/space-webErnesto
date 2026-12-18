@@ -26,10 +26,11 @@ function Inicio() {
         <div className="contenedor-bienvenido">
           <p className="bienvenido">Bienvenido</p>
           <p className="bienvenido-texto">
-            Mi nombre es <span>Edgar Gutiérrez</span> y me especializo en el
-            desarrollo de páginas web utilizando las mejores tecnologías
-            disponibles, como frameworks, lenguajes de programación y otras
-            herramientas modernas.
+            En <span>Espacio para Emprender</span> ayudamos a pequeños y
+            medianos negocios a crecer de manera digital: desde páginas web y
+            control de inventarios, hasta fidelización de clientes con tarjetas
+            de lealtad digital. Comunícate con nosotros por WhatsApp, Instagram
+            o Gmail.
           </p>
         </div>
       </div>
@@ -64,19 +65,19 @@ function Inicio() {
         <div className="categorias-seccion-inicio">
           <div className="categoria-mini">
             <i className="fas fa-address-book"></i>
-            <p>Blog</p>
+            <p><span>Blog</span></p>
           </div>
           <div className="categoria-mini">
             <i className="fas fa-folder-open"></i>
-            <p>Portafolio</p>
+            <p><span>Portafolio</span></p>
           </div>
           <div className="categoria-mini">
             <i className="fas fa-award"></i>
-            <p>Formación</p>
+            <p><span>Formación</span></p>
           </div>
           <div className="categoria-mini">
             <i className="fas fa-store"></i>
-            <p>Tienda online</p>
+            <p><span>Tienda online</span></p>
           </div>
         </div>
       </div>

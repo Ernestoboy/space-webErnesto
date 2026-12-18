@@ -1,10 +1,10 @@
-/* ===== FOOTER ===== */
+/* ===== FOOTER (LIGHT STUDIO) ===== */
 .contenedor-footer {
   position: relative;
   width: 100%;
   padding: 4.5rem 9.5vw 2.2rem 5vw;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  background: linear-gradient(180deg, rgba(6, 8, 34, 0.55) 0%, rgba(3, 4, 20, 0.92) 100%);
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.86) 0%, #f1f5f9 100%);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   color: var(--text-secondary);
@@ -22,8 +22,8 @@
   left: 50%;
   transform: translateX(-50%);
   width: min(620px, 78%);
-  height: 2px;
-  background: linear-gradient(90deg, transparent, var(--space-orange), var(--space-cyan), transparent);
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #d81b60, #ff9f2e, #06b6d4, transparent);
 }
 
 .footer-grid {
@@ -44,13 +44,13 @@
   font-family: var(--font-display);
   font-size: 1.08rem;
   font-weight: 700;
-  background: linear-gradient(135deg, #ffffff 0%, var(--space-cyan) 75%);
+  background: linear-gradient(135deg, #0f172a 0%, #2563eb 75%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   padding-bottom: 0.6rem;
   margin: 0 0 0.25rem 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
 }
 
 .care {
@@ -65,13 +65,14 @@
   gap: 0.65rem;
   font-family: var(--font-body);
   font-size: 0.92rem;
-  color: var(--text-secondary);
+  font-weight: 500;
+  color: #475569;
   margin: 0;
   transition: color 0.25s ease, transform 0.25s ease;
 }
 
 .footer-item:hover {
-  color: #ffffff;
+  color: #0f172a;
   transform: translateX(3px);
 }
 
@@ -83,9 +84,9 @@
   align-items: center;
   justify-content: center;
   font-size: 0.8rem;
-  color: var(--space-cyan);
-  background: rgba(0, 229, 255, 0.08);
-  border: 1px solid rgba(0, 229, 255, 0.18);
+  color: #2563eb;
+  background: rgba(6, 182, 212, 0.12);
+  border: 1px solid rgba(37, 99, 235, 0.16);
   flex-shrink: 0;
 }
 
@@ -96,8 +97,9 @@
   gap: 0.75rem;
   padding: 1.15rem 1.25rem;
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
 }
 
 .gmail-head {
@@ -106,15 +108,15 @@
   gap: 0.55rem;
   font-family: var(--font-display);
   font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--space-cyan);
+  font-weight: 700;
+  color: #d81b60;
 }
 
 .gmail-correo {
   font-family: var(--font-body);
   font-size: 0.92rem;
-  font-weight: 500;
-  color: #ffffff;
+  font-weight: 600;
+  color: #0f172a;
   word-break: break-all;
   margin: 0;
 }
@@ -136,20 +138,21 @@
 
 .contenedor-footer .copiar {
   color: #ffffff;
-  background: linear-gradient(135deg, rgba(29, 146, 226, 0.35), rgba(124, 77, 255, 0.35));
-  border: 1px solid rgba(0, 229, 255, 0.32);
+  background: var(--logo-cool);
+  border: none;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.24);
 }
 
 .contenedor-footer .copiar:hover {
-  background: linear-gradient(135deg, var(--space-accent), var(--space-purple));
+  background: var(--logo-warm);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(29, 146, 226, 0.35);
+  box-shadow: 0 8px 22px rgba(216, 27, 96, 0.3);
 }
 
 .contenedor-footer .copiado {
-  color: #86efac;
+  color: #15803d;
   background: rgba(34, 197, 94, 0.14);
-  border: 1px solid rgba(34, 197, 94, 0.4);
+  border: 1px solid rgba(21, 128, 61, 0.3);
 }
 
 /* ===== PIE FINAL ===== */
@@ -157,14 +160,14 @@
   width: 100%;
   max-width: 1380px;
   padding-top: 1.4rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
   text-align: center;
 }
 
 .footer-bottom p {
   font-family: var(--font-body);
   font-size: 0.82rem;
-  color: rgba(255, 255, 255, 0.45);
+  color: #64748b;
   margin: 0;
 }
 
